@@ -1,3 +1,5 @@
+
+
 # AskElira Trader - Autonomous Prediction Market Trading
 
 > **Built on the [AskElira Framework](https://github.com/AskElira/askelira)** - Multi-agent orchestration with swarm intelligence
@@ -130,12 +132,11 @@ Elira: "68% YES. Current odds: 2.4x payout. Placing $25 bet (tier 1)."
 
 ## 📊 Dashboard
 
-**Live pipeline visualization at:** http://localhost:3000
+**Live pipeline visualization at:** http://localhost:8888
 
 ```bash
-cd ~/Desktop/quantjellyfish-dashboard
-npm install
-npm run dev
+# Run from repository root
+python -m dashboard --demo
 ```
 
 **Features:**
